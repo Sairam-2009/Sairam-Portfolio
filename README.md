@@ -1,76 +1,19 @@
-# Sairam-Portfolio
-A creative space where imagination meets design. This gallery showcases my fashion design concepts, creative ideas, and original designs. Each piece reflects my interest in exploring styles, experimenting with details, and expressing creativity through fashion. I look forward to learning, improving, and adding more designs to this collection.
-# SAIRAM S — Personal Portfolio
+# Sairam S — Portfolio Website
 
-Welcome to my personal portfolio! This website is a collection of my academic journey, technical projects, achievements, skills, and creative interests.
+A responsive personal portfolio for Sairam S, featuring a three-colour elegant theme (midnight charcoal, soft sage and coral), a personal profile photo, projects, education, certificates, creative interests and contact details.
 
-## About Me
+## View locally
+1. Extract this ZIP file.
+2. Open the `sairam_portfolio` folder.
+3. Double-click `index.html` to open it in a browser.
 
-I am **Sairam S**, an Information Technology student at **KPR Institute of Engineering and Technology (KPRIET)**, passionate about technology, software development, problem-solving, and creative design.
+Keep the `assets` folder beside `index.html`; it contains the profile photo and certificate images.
 
-I enjoy learning new technologies, building practical projects, participating in technical events, and exploring ideas that combine technology with creativity.
+## Publish with GitHub Pages
+1. Create a GitHub repository (for example, `sairam-portfolio`).
+2. Upload all files and folders inside `sairam_portfolio` to the repository root.
+3. Open **Settings → Pages**.
+4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+5. Wait for GitHub Pages to publish the site.
 
-## Skills & Interests
-
-- C Programming
-- Python and Programming Fundamentals
-- Web Development
-- Arduino and ESP32-based Projects
-- IoT and Smart Systems
-- Problem Solving
-- Fashion and Creative Design
-
-## Projects
-
-### 1. Smart Farm Tank
-A smart water-level monitoring and pump management system using ESP32 and an ultrasonic sensor, with a web dashboard for monitoring tank conditions.
-
-### 2. Digital Complaint Registration and Tracking System
-A menu-driven C project that allows users to register, view, search, update, and delete complaints.
-
-### 3. Arduino-Based Ultrasonic Object Detection System
-An object detection project using Arduino Uno and an HC-SR04 ultrasonic sensor, with a buzzer alert system.
-
-## My Design Studio
-
-A dedicated creative gallery showcasing my fashion design concepts, original ideas, and creative explorations. It represents my interest in combining imagination, style, and design.
-
-## Achievements & Certifications
-
-- MATLAB Onramp — MathWorks
-- Machine Learning Onramp — MathWorks
-- TECHKATHON 2K26 — National-Level Hackathon
-- ICT Academy Youth Talk 2026
-- Swadeshi Knowledge Quiz 2026 — Distinction
-- FUSION 2026 — 24-Hour Hardware Hackathon
-- Project Expo — KPRIET
-- Hands-Only CPR — American Heart Association
-- Semiconductor Optics & AI-Powered Sensing Webinar
-
-## Portfolio Features
-
-- Personal introduction and profile
-- Technical skills and interests
-- Project showcase
-- Achievements and certifications
-- Separate fashion design gallery
-- Contact and professional profile links
-- Responsive website design
-
-## Connect With Me
-
-- **Email:** thesai2906@gmail.com
-- **GitHub:** [Sairam-2009](https://github.com/Sairam-2009)
-- **LinkedIn:** [Sairam S](https://www.linkedin.com/in/sairam-s-467370438/)
-
-## Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-
----
-
-*Learning, building, and creating — one step at a time.*
-
-© 2026 Sairam S. All Rights Reserved.
+The contact form opens the visitor's email application using a `mailto:` link; it does not store messages on a server.
